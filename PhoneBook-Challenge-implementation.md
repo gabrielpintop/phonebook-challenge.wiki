@@ -10,9 +10,9 @@ Talking about the front, as they are simply static files (when compiled) it is p
 
 Related to the database, I used a mySQL database provided by CleverCloud. This database has some restrictions, as it only allows 5 simultaneous connections and 10 mb of data. 
 
-Finally, all the provided information can be summarized on the following diagram:
+Finally, all the provided information can be summarized in the following diagram:
 
-
+![Phonebook Diagram](https://raw.githubusercontent.com/gabrielpintop/phonebook-challenge/master/PhoneBook/diagram/PhonebookDiagram.jpg)
 
 * For information about how to run the back and front implementantions, please go to the README of each project.
 

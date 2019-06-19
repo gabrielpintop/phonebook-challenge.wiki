@@ -18,7 +18,7 @@ Finally, all the provided information can be summarized in the following diagram
 
 ![Phonebook Diagram](https://raw.githubusercontent.com/gabrielpintop/phonebook-challenge/master/PhoneBook/diagram/PhonebookDiagram.jpg)
 
-* For information about how to run the back and front implementantions, please go to the README of each project.
+For information about how to run the back and front implementantions, please go to the README of each project.
 
 - [Front](https://github.com/gabrielpintop/phonebook-challenge/tree/master/phone-book-front)
 - [Back](https://github.com/gabrielpintop/phonebook-challenge/tree/master/phone-book-back)

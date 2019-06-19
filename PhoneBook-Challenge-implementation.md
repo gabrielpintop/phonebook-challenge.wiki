@@ -18,4 +18,4 @@ Finally, all the provided information can be summarized in the following diagram
 
 ### The implementation of the PhoneBook can be seen here https://gabrielpintop.github.io/phonebook-challenge/
 
-- As Heroku is being used on it's free plan, the first request of each function may fail, if the server was shutdown, as the server takes some time to prepare to receive the request.
+- As Heroku is being used on it's free plan, the first request of each function may fail, if the server was shutdown, as the server takes some time to prepare to receive the request. Also, due to the use of a free mySQL database and the limit of connections and session time, is possible that some requests failed due to this. But trying to make the request again should fix any problem.

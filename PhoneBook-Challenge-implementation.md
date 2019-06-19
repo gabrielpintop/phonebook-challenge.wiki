@@ -1,3 +1,7 @@
+### The implementation of the PhoneBook can be seen here https://gabrielpintop.github.io/phonebook-challenge/
+
+- As Heroku is being used on it's free plan, the first request of each function may fail, if the server was shutdown, as the server takes some time to prepare to receive the request. Also, due to the use of a free mySQL database and the limit of connections and session time, is possible that some requests failed due to this. But trying to make the request again should fix any problem.
+
 # Implementation
 
 Based on the fact that Java is one of the main languages used in LiveVox (as far as I remember) and that it is also one of the main and most known languages nowdays, I decided to implement all the back end logic with it. And taking into account that React JS is going to be the main front end framework in the related company projects, plus all the capabalities and advantages that it offers, I decided to also use it. 
@@ -16,6 +20,6 @@ Finally, all the provided information can be summarized in the following diagram
 
 * For information about how to run the back and front implementantions, please go to the README of each project.
 
-### The implementation of the PhoneBook can be seen here https://gabrielpintop.github.io/phonebook-challenge/
+- [Front](https://github.com/gabrielpintop/phonebook-challenge/tree/master/phone-book-front)
+- [Back](https://github.com/gabrielpintop/phonebook-challenge/tree/master/phone-book-back)
 
-- As Heroku is being used on it's free plan, the first request of each function may fail, if the server was shutdown, as the server takes some time to prepare to receive the request. Also, due to the use of a free mySQL database and the limit of connections and session time, is possible that some requests failed due to this. But trying to make the request again should fix any problem.
